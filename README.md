@@ -505,6 +505,7 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 #### Paper & Workflow Agents
 
 - [Paper2Agent](https://github.com/jmiao24/Paper2Agent) — Multi-agent system that transforms research papers and associated code into interactive, testable scientific agents and MCP tools.
+- [Labweave](https://github.com/founden-bot/labweave-mcp) - Open Python/R CLI, Google Colab notebook, and keyless MCP server mapping computational biology predictions to ordered wet-lab validation steps backed by 226 US/EU contract labs and published university core facility pricing (https://labweave.co/labs/plan).
 
 ### Foundation Models
 
